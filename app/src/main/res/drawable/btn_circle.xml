@@ -1,0 +1,8 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <corners android:radius="40dp"/>
+    <!-- Color base blanco para que se vea -->
+    <solid android:color= "@android:color/white"/>
+</shape>
+
+
